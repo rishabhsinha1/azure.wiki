@@ -63,8 +63,10 @@ Azure Login: You must be logged in to the Azure CLI with appropriate permissions
 echo "Listing all groups and their Object IDs..."
 
 groups=$(az ad group list --query '[].{DisplayName:displayName, ObjectId:id}' --output tsv)
-
+`
 # Check if any groups were found
+`echo "No groups found."`
+`
 if [ -z "$groups" ]; then
   echo "No groups found."
   exit 1
