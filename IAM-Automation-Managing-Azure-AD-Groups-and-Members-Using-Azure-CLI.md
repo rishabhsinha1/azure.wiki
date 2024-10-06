@@ -55,28 +55,23 @@ Azure Login: You must be logged in to the Azure CLI with appropriate permissions
 ●	It uses the az ad group member list command with a query to format the output as a table, showing the user principal names and display names of the group members.
 
 ### Script
-
+```
 #!/bin/bash
 
 # List all groups and their Object IDs
-`
 echo "Listing all groups and their Object IDs..."
-
 groups=$(az ad group list --query '[].{DisplayName:displayName, ObjectId:id}' --output tsv)
-`
+
 # Check if any groups were found
-`echo "No groups found."`
-`
 if [ -z "$groups" ]; then
   echo "No groups found."
   exit 1
 fi
-`
+
 # Display the groups to the user
-`
 echo "Available Groups:"
 echo "$groups" | awk -F'\t' '{print $1}'
-`
+
 # Prompt the user to input the display name of the group they want to check
 read -p "Enter the display name of the group you want to check: " group_name
 
@@ -96,7 +91,7 @@ fi
 echo "Listing users in the group '$group_name' (Object ID: $object_id)..."
 az ad group member list --group "$object_id" --query '[].{UserPrincipalName:userPrincipalName, DisplayName:displayName}' --output table
 
-
+```
 
 
 
