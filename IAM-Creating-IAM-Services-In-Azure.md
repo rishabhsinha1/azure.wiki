@@ -22,7 +22,9 @@ We can see user is created.
 
 We have to run this command to list the Users in our Azure AD tenancy.
 
-```az ad user list --output table```
+```
+az ad user list --output table
+```
 
 ![image](https://github.com/user-attachments/assets/8fef7c7f-3651-4043-a24c-3876115bfcbc)
 
@@ -44,8 +46,9 @@ Group created
 # Checking Group from CLI
 
 We have to run this command to list the Groups in our Azure AD tenancy.
-
-```az ad group list --output table```
+```
+az ad group list --output table
+```
 
 ![image](https://github.com/user-attachments/assets/6fce0b0c-10eb-43ba-954e-0c75ebab0131)
  
@@ -81,7 +84,9 @@ Resource group created.
 
 We have to run this command to list the Resource Groups in our Azure AD tenancy.
 
-`az group list --output table`
+```
+az group list --output table
+```
 
 ![image](https://github.com/user-attachments/assets/58f7e47c-cf2e-465a-8aad-80047c5608dc)
  
