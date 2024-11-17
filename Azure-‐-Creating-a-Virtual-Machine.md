@@ -1,4 +1,4 @@
-## Azure - Creating a Virtual Machine
+# Azure - Creating a Virtual Machine
 
 Before Creating the VM, make sure that we have configured a Virtual Network(Vnet) and its subnets in the same resource group ,which we can use to create a VM.
 
