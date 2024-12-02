@@ -1,6 +1,6 @@
 *Turning a Virtual Machine into a Web Server
 
-** Connecting to our VM through RDP
+**Connecting to our VM through RDP
 
 We have to go into the VM created  Connect
 
@@ -30,7 +30,7 @@ Now we are connected to our VM through RDP.
 
 ![image](https://github.com/user-attachments/assets/20120d8a-614f-4f05-8bca-636d7e48f917)
 
-** Turning the server into a web server
+**Turning the server into a web server
 
 Now for turning this server into a web server , we have to click on Add roles and features
 
@@ -60,7 +60,7 @@ Now we have to go into Internet Explorer and search for Localhost
 
 So our server is now a web server.
 
-** Adding Inbound rules in VM.
+**Adding Inbound rules in VM.
 
 For Completeness of this, We have to open Port 80 and Port 443 also , for that we have to add Inbound rules in our VM, Go to VM  Network Settings Create Port Rule  Inbound port rule
 
